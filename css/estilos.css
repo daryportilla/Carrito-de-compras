@@ -1,0 +1,173 @@
+/* Estilos Generales */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+header {
+  background-color: #1a202c;
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+/* Contenedor de dos columnas */
+.contenedor-principal {
+  display: flex;
+  flex: 1; 
+  height: calc(100vh - 62px); 
+}
+
+/* ==========================================
+   COLUMNA IZQUIERDA: Productos (con scroll)
+   ========================================== */
+.seccion-productos {
+  flex: 3; 
+  padding: 20px;
+  overflow-y: auto; 
+  background-color: #f8fafc;
+}
+
+.seccion-productos h2 {
+  margin-bottom: 20px;
+  color: #334155;
+}
+
+/* Grilla para que los productos se organicen de forma limpia */
+.grilla-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.producto {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nombre-producto {
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.precio {
+  color: #059669;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.producto button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.producto button:hover {
+  background-color: #1d4ed8;
+}
+
+/* ==========================================
+   COLUMNA DERECHA: Carrito Fijo / Scrollable
+   ========================================== */
+.columna-carrito {
+  flex: 1; /* Toma el 25% del ancho */
+  min-width: 320px;
+  background-color: white;
+  border-left: 2px solid #e2e8f0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  height: 100%;
+}
+
+.columna-carrito h2 {
+  margin-bottom: 15px;
+  color: #1e293b;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 10px;
+}
+
+/* Área interna del carrito con scroll */
+.carrito-scroll {
+  flex: 1;
+  overflow-y: auto; 
+  margin-bottom: 15px;
+  padding-right: 5px;
+}
+
+#carrito {
+  list-style: none;
+}
+
+#carrito li {
+  padding: 10px;
+  background-color: #f8fafc;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  border-left: 4px solid #2563eb;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Parte inferior del carrito (Totales y Botones) */
+.carrito-totales {
+  border-top: 2px solid #f1f5f9;
+  padding-top: 15px;
+}
+
+.total-texto {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #1e293b;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-finalizar {
+  width: 100%;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background 0.2s;
+}
+
+.btn-finalizar:hover {
+  background-color: #059669;
+}
+
+#paypal-button-container {
+  margin-top: 10px;
+}
