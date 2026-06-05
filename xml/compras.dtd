@@ -1,0 +1,5 @@
+<!ELEMENT compras (compra+)>
+<!ELEMENT compra (producto, precio, fecha)>
+<!ELEMENT producto (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>

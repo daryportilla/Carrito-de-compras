@@ -11,10 +11,17 @@ paypal.Buttons({
   onApprove: function(data, actions) {
     return actions.order.capture().then(function(details) {
       alert("Pago realizado por: " + details.payer.name.given_name);
-      
+
+      fetch("php/procesar.php", { // Enviar carrito al backend
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ carrito, total })
+      })
+      .then(res => res.text())
+      .then(msg => alert(msg));
     });
   },
-  onCancel: function (data) {
+  onCancel: function () {
     alert("Pago cancelado");
   },
   onError: function (err) {

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE compras SYSTEM "compras.dtd">
+<compras>
+  <compra>
+    <producto>Laptop Core i7</producto>
+    <precio>850</precio>
+    <fecha>2026-06-05</fecha>
+  </compra>
+</compras>
